@@ -11,3 +11,5 @@ https://claude.ai/artifact/Cp8QekNCR68yDaHEvBm1Xb
 Claude skills that pick the best-fit resume for a job description, rewrite it for ATS, and build a tailored resume and cover letter. Shared as reusable templates.
 ### [LinkedIn Content Pipeline](https://github.com/patspena-alt/LinkedIn-content-pipeline)
 A three stage Claude pipeline that scans the news in my space, filters it to topics I can credibly speak to, and drafts a post in my own voice, with every source credited.
+### [AI Morning Brief](https://github.com/patspena-alt/AI-morning-brief)
+A Claude skill that rebuilds a personal news dashboard every weekday morning: priority news lanes, a stock watchlist with sourced market moves, AI launches, hiring signals, and an interview talking point, with every number sourced.
